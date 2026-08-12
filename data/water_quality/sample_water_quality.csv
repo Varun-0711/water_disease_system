@@ -1,0 +1,31 @@
+date,ward,location,source,ph,turbidity,tds,temperature,quality_score,risk_level
+2024-05-01,RS Puram,River bank near RS Puram,manual,7.2,1.5,220,27,82.5,Low
+2024-05-03,Gandhipuram,Municipal tap water Gandhipuram,manual,7.8,2.1,310,29,71.4,Low
+2024-05-05,Peelamedu,Tank water Peelamedu,manual,6.9,4.5,380,31,58.2,Medium
+2024-05-07,Singanallur,Borewell water Singanallur,manual,8.1,3.2,450,28,61.7,Medium
+2024-05-09,Ukkadam,Open well Ukkadam,manual,6.4,8.7,620,30,32.1,High
+2024-05-11,Saibaba Colony,Overhead tank water,manual,7.5,1.2,190,27,88.9,Low
+2024-05-13,Vadavalli,River water sample,manual,6.8,6.4,510,32,42.3,Medium
+2024-05-15,Kuniyamuthur,Borewell water,manual,7.3,2.8,260,28,75.6,Low
+2024-05-17,Podanur,Open well water,manual,8.4,4.1,340,29,59.8,Medium
+2024-05-19,Ganapathy,Municipal supply,manual,7.1,1.8,230,27,84.2,Low
+2024-05-21,RS Puram,Noyyal river sample,manual,6.5,9.2,680,31,27.4,High
+2024-05-23,Gandhipuram,Tank water sample,manual,7.6,2.5,280,28,77.1,Low
+2024-05-25,Peelamedu,Borewell near airport,manual,7.9,3.8,410,30,63.4,Medium
+2024-05-27,Singanallur,Open drainage water,manual,5.9,12.4,890,33,11.2,High
+2024-05-29,Ukkadam,Treated municipal water,manual,7.4,1.4,210,27,86.7,Low
+2024-06-01,RS Puram,River bank sample post-rain,manual,6.7,7.8,590,31,34.6,High
+2024-06-03,Gandhipuram,Community borewell,manual,7.2,2.2,300,28,78.3,Low
+2024-06-05,Peelamedu,Water tank near hospital,manual,7.7,1.9,240,27,83.6,Low
+2024-06-07,Singanallur,Open drainage,manual,6.1,10.5,760,32,18.9,High
+2024-06-09,Ukkadam,Noyyal tributary,manual,6.6,8.1,640,31,30.1,High
+2024-06-11,Saibaba Colony,Overhead tank,manual,7.5,1.1,200,26,89.4,Low
+2024-06-13,Vadavalli,River Bhavani upstream,manual,7.0,3.1,310,29,72.8,Low
+2024-06-15,Kuniyamuthur,Industrial area borewell,manual,7.8,5.4,480,30,51.3,Medium
+2024-06-17,Podanur,Community tap water,manual,7.3,1.8,230,27,84.9,Low
+2024-06-19,Ganapathy,Municipal overhead tank,manual,7.6,2.0,250,28,81.2,Low
+2024-06-21,RS Puram,Post-flood river sample,manual,5.8,15.2,1100,32,5.1,High
+2024-06-23,Gandhipuram,Treated water post chlorination,manual,7.4,0.8,180,26,92.3,Low
+2024-06-25,Peelamedu,Stagnant water near road,manual,6.3,11.7,820,33,14.7,High
+2024-06-27,Singanallur,Municipal supply after treatment,manual,7.5,1.5,220,27,85.5,Low
+2024-06-29,Ukkadam,Open well sample,manual,6.8,6.2,550,30,41.8,Medium

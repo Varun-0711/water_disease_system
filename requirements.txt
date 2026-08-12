@@ -1,0 +1,41 @@
+# ============================================================
+# GAN-Based Early Warning System for Water-Borne Diseases
+# Requirements File – Install with: pip install -r requirements.txt
+# ============================================================
+
+# --- Web Framework ---
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9      # For file uploads in FastAPI
+
+# --- Database ---
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0            # Async SQLite driver
+
+# --- Data Science & ML ---
+torch>=2.0.0                 # PyTorch (CPU version; GPU if CUDA available)
+torchvision>=0.15.0          # CNN image transforms
+scikit-learn>=1.3.0          # Random Forest, metrics, confusion matrix
+pandas>=2.0.0                # CSV handling, dataframes
+numpy>=1.24.0                # Numerical ops
+
+# --- Computer Vision ---
+opencv-python>=4.7.0         # Water image preprocessing
+Pillow>=9.5.0                # Image loading for PyTorch
+
+# --- Dashboard ---
+streamlit>=1.30.0            # Main dashboard UI
+plotly>=5.18.0               # Interactive charts (gauges, line plots)
+folium>=0.15.0               # Map visualization
+streamlit-folium>=0.18.0     # Folium integration for Streamlit
+
+# --- HTTP Client (for Streamlit <-> FastAPI) ---
+requests>=2.31.0
+httpx>=0.25.0
+
+# --- Utilities ---
+python-dotenv>=1.0.0         # Environment variables
+pydantic>=2.0.0              # Data validation (FastAPI models)
+tqdm>=4.65.0                 # Progress bars for training
+matplotlib>=3.7.0            # Confusion matrix plots, training curves
+seaborn>=0.12.0              # Heatmaps for confusion matrix

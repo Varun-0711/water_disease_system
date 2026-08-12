@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "name": "Coimbatore Wards (Simplified)",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "ward": "RS Puram", "ward_no": 1, "area_km2": 3.2 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.940, 10.995], [76.955, 10.995], [76.955, 11.010], [76.940, 11.010], [76.940, 10.995]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Gandhipuram", "ward_no": 2, "area_km2": 4.1 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.955, 11.000], [76.970, 11.000], [76.970, 11.015], [76.955, 11.015], [76.955, 11.000]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Peelamedu", "ward_no": 3, "area_km2": 5.8 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.990, 11.005], [77.010, 11.005], [77.010, 11.025], [76.990, 11.025], [76.990, 11.005]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Saibaba Colony", "ward_no": 4, "area_km2": 2.9 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.935, 11.005], [76.950, 11.005], [76.950, 11.020], [76.935, 11.020], [76.935, 11.005]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Singanallur", "ward_no": 5, "area_km2": 6.2 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.985, 10.980], [77.005, 10.980], [77.005, 11.000], [76.985, 11.000], [76.985, 10.980]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Vadavalli", "ward_no": 6, "area_km2": 7.0 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.900, 11.010], [76.920, 11.010], [76.920, 11.030], [76.900, 11.030], [76.900, 11.010]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Kuniyamuthur", "ward_no": 7, "area_km2": 4.5 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.930, 10.960], [76.950, 10.960], [76.950, 10.980], [76.930, 10.980], [76.930, 10.960]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Podanur", "ward_no": 8, "area_km2": 5.3 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.950, 10.950], [76.975, 10.950], [76.975, 10.970], [76.950, 10.970], [76.950, 10.950]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Ukkadam", "ward_no": 9, "area_km2": 3.7 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.955, 10.985], [76.975, 10.985], [76.975, 11.000], [76.955, 11.000], [76.955, 10.985]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ward": "Ganapathy", "ward_no": 10, "area_km2": 4.8 },
+      "geometry": { "type": "Polygon", "coordinates": [[[76.970, 11.015], [76.990, 11.015], [76.990, 11.030], [76.970, 11.030], [76.970, 11.015]]] }
+    }
+  ]
+}
